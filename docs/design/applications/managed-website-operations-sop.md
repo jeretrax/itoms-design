@@ -31,6 +31,15 @@ The site view shows **current observed status**, **Monitoring History**, **Daily
 
 From a saved check, backup, capture, or authorized finding, choose **Create WAYWO Ticket** or **Add to Existing Ticket**. Preview the company, site, type, short factual summary, and scope-checked source link. Prefer the existing ticket for the same issue. WAYWO owns work and approvals; original observations stay in SOMS. Ticket types: **Backup**, **Restore**, **Update DNS**, **Set Up Monitor**, **Respond to Monitor**, and **Website Security Review**. A ticket is a request for work, not authority to make the change.
 
+## 6. Ask MOMS about a customer's website — internal Traxler workflow
+
+1. A Traxler staff member stays in their MOMS chat, selects the authorized customer and website, and asks a question such as “Is this site backed up, and when did we last test a restore?” or “We spotted an unexpected page change; what has our team verified?”
+2. MOMS passes the selected company and site context to the approved SOMS lookup. Route uptime, hosting and backup coverage to NOC. Route permitted security status questions to SOC only when relevant. Verify both the staff member's entitlement and the MOMS caller's allowed action at the source. Do not use a broad shared credential to bypass either boundary.
+3. SOMS returns an authorized answer with source references: last confirmed off-host backup, files and database coverage, last verified restore, or an allowed security summary. MOMS returns it in the same conversation and identifies stale, unknown, or inaccessible information. Raw security evidence, backup files and server credentials stay in their owning systems.
+4. Questions are read-only. If follow-up is warranted, offer manual **Create WAYWO Ticket** or **Add to Existing Ticket** with an authorized source reference. No automatic escalation, notification, client communication or live change.
+
+This workflow is for Traxler staff asking about a customer site; it does not expose internal SOMS or SOC information to customers through MOMS.
+
 ## Walkthroughs for acceptance
 
 | Scenario | Expected result |
