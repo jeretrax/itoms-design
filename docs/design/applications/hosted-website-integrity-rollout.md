@@ -2,6 +2,14 @@
 
 Status: proposed rollout plan, not a production activation. The ratified [public-facing monitoring plan](email-domain-agent-work-package.md) is unchanged. Apply only to authorized Traxler-hosted WordPress sites; authorized read-only inventory may run against production, and the first restore exercise is on an isolated staging site. This plan does not itself authorize installing tools, changing a production schedule, or restoring over Zero/Six production.
 
+## Agent naming key
+
+- **MOMS Marketing Manager:** Website and SEO questions; can request only approved cross-department summaries.
+- **SOMS NOC Agent:** Infrastructure operations, public monitoring, hosting status and backup coverage.
+- **SOMS SOC Agent:** Website integrity, restricted security findings and incident review.
+
+**MOMS and SOMS are applications, not agent names.** The two initial read-only routes are **MOMS Marketing Manager → SOMS NOC Agent** for **Backup Coverage** and **Website Uptime**. Both default to off. Neither calls the SOMS SOC Agent. All three are defined roles, not proof of deployment.
+
 ## Tools and owners
 
 | Tool | Job | Owner |
