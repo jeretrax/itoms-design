@@ -44,6 +44,10 @@ Each row is a **directional permission** with its own on/off switch. All rows ar
 - **Stop recursive calls:** For the initial design, the originating agent may call the approved department once per topic, with a small total call and time budget. A responding department can read its own approved records but **cannot delegate onward** in that request. Reject repeated route/topic/site calls for the same request ID; use a finite timeout and report missing answers rather than looping. Record the originator, route, topic, scope, time and outcome in the audit trail.
 - **Example:** Traxler staff ask MOMS for one customer's site summary. MOMS may ask NOC about backup history and DNS, plus SOC about security status if enabled and relevant. It distinguishes the number of successful backup runs from the number of copies retained and from restore verification. Sample claims such as “32 retained copies” or “no observed DNS changes in 30 days” must come from the records, never from an example or missing data. See the [Managed Website SOP](managed-website-operations-sop.md).
 
+### Route lifecycle in settings
+
+Use a shared permission registry rather than hard-coding the first two routes as the only choices. Each approved operation gets its own entry with a source, destination, topic, allowed fields, site scope and owner. Settings distinguishes **mapped / not built**, **available / off**, and **enabled for an approved scope**. Build and expose both pilot routes in settings at launch, with delivery and execution off by default; administrators can review and configure them without enabling them. Future topics can be added as separately implemented and tested capabilities, not unlocked by a wildcard grant or a change to an agent prompt. Every new route inherits default deny, the same audience checks and the one-hop limit.
+
 ### Initial internal pilot: two read-only routes
 
 1. **MOMS → NOC · Backup coverage:** Return last verified successful backup time, files/database coverage, off-host status and last restore test (or unknown).
