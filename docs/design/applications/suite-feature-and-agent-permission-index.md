@@ -35,6 +35,16 @@ For the pilot, **Backup Coverage** and **Website Uptime** go from the **MOMS Mar
 
 **Runtime split:** The portal and module UIs are web applications. Scheduled checks run in Traxler-controlled workers, not OpenAI; external checks run outside the hosting network. Hosted backup and security tools collect separate evidence. MOMS, SOMS, WAYWO and ITOMS each enforce their own access and own their records. Track environment, live URL, owner and release state separately from the feature map; don't infer a live instance from a design path.
 
+## Company selection and portfolio view
+
+Use the same MOMS and SOMS interfaces for Traxler's own operations and work Traxler provides to customers. Carry three distinct facts: the company/site the work is about, the provider performing it, and the viewer or agent's authorized scope. A Traxler-prefixed record describes Traxler's own work or assets; provider authorship alone does not make a customer record internal to Traxler.
+
+- **One sign-in, explicit company and site.** Show the active company and site in the work view and chat. Internal Traxler staff can switch across separately authorized customer companies; customer-facing access is not part of this rollout.
+- **Portfolio is a view, not a permission.** A single authorized customer contact can be eligible to see multiple related companies in one view. Group only authorized companies; do not infer entitlement from common ownership, a vendor relationship, or a shared domain name. Per-company and per-site permission checks still apply to each result, total, and action. No new canonical object type or relationship is declared here.
+- **Same interface, different authorized records.** A portfolio summary shows which allowed company or site needs attention. Drilling into a company shows the same site experience with its own monitoring, backup, marketing, and ticket records. Apply the existing permission checks to links and exports; do not include restricted evidence in a roll-up.
+- **Switching resets scope.** Recheck authorization and do not reuse a previous company's data, pending action, or chat tool context as evidence for the newly selected company. Portfolio-wide questions must be explicit and limited to eligible companies. The existing inter-agent pilot stays off by default, single-site and read-only.
+- **Design test:** Give a sample owner access to two fictional sister companies, and give an agency access to just one. The owner can switch or see the permitted roll-up. The agency cannot see totals, search results, backup details, or ticket links for the other company. Revoke one grant and verify it disappears without moving or duplicating records.
+
 ## 2. Agent access: allow a named transaction, not department access
 
 Each row is a **directional permission** with its own on/off switch. All rows are **off by default**. Only the two read-only examples below are in scope for the initial internal pilot; the rest are future reference, not rollout candidates. No raw SOC logs, server paths or backup artifacts are returned by these summary permissions.
