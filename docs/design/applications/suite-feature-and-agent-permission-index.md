@@ -1,0 +1,47 @@
+# Traxler suite — feature sitemap and agent permission index
+
+**Status:** Working index of agreed capabilities and proposed access controls, not a deployment inventory or grant of access. No inter-agent route is turned on by this document. Update the two registers together when a feature or permitted transaction changes. The ratified SOMS schedules and pilot limits remain in the [monitoring work package](email-domain-agent-work-package.md).
+
+## 1. Feature sitemap: what we can do and where it belongs
+
+| Feature or function | Application and location | Authoritative record / scope |
+| --- | --- | --- |
+| Ask about a selected customer or site | Traxler portal → Ask Traxler; internal MOMS chat for marketing workflows | The conversation keeps the authorized context; it does not own operational records. |
+| Website uptime and expected content | SOMS NOC → Monitoring → Websites | External HTTP status, redirects, expected content, observed failure/recovery; 15-minute schedule in the design. |
+| Website archive and public changes | SOMS NOC → Monitoring → Websites → Archive | Dated replay and change history, at least daily. Traxler-controlled storage. Separate from restorable backups. |
+| Website performance, visitor journeys, public service endpoints | SOMS NOC → Monitoring | Timing, approved page/form checks and endpoint reachability. Form submissions require an approved test destination. |
+| Public DNS, mail DNS, domain and TLS, mail delivery | SOMS NOC → Monitoring → Domains | Public and mail DNS history at least daily; known-selector DKIM only. Domain/TLS continuity and synthetic mail delivery are separate checks. DNS settings are not proof of delivery. |
+| Monitor health and alert routing | SOMS NOC → Monitoring → Check History / Alert Rules | Due vs. run, last verified observation, unknown/missed status, and configurable destinations. Pilot records only, no delivery or auto-ticketing. |
+| Site hosting and backup coverage | SOMS NOC → Managed Websites → Monitoring / Daily Backup History | Hosting system produces nightly files-plus-database copies off-host. SOMS records coverage, retention, last backup, and last verified restore separately. |
+| Hosted website integrity and security | SOMS SOC → Hosted Website Integrity | Restricted file-change evidence, scanner findings and incident review. Human-authorized cleanup only. |
+| Website design and SEO | MOMS → Website & SEO | Page and authorized source comparisons, design drafts, technical SEO recommendations, approved changes and performance tracking. Paid media is a separate optional service; spend requires approval. |
+| Ticket, radar item, project, time or handoff | WAYWO → Service Desk / Work / Projects / Time | Work, ownership, time, and status. **Create ticket / Add to existing** from every authorized SOMS record. Time Nanny captures proposed time; Time Sentiment reviews confirmed effort against approved goals. |
+| Policies, service commitments, audits and evidence | ITOMS → Governance / Audit Readiness | Approved policy, control, scope, risks, commitments and selected evidence links. Not a raw SOC or monitoring feed. |
+| Internal operations and roles | WAYWO → Operations / Projects; restricted role and workforce register for Linda | Operational work and approved staffing/role decisions stay distinct. Mark the workforce register runtime as unassigned until selected. |
+| Sales, accounting, executive review | Approved CRM/accounting systems; CEO Desk for unresolved decisions | Sales and Accounting are defined seats; don't assume they are portal modules or that raw records can be shared. CEO Desk gets authorized summaries, not unrestricted access. |
+| Software and client website implementation | Development workflow → GitHub / Codex / staging | Development manager scopes; developer implements; independent QA reviews; human release owner approves. Client repo and environment remain separately scoped. |
+
+**Runtime split:** The portal and module UIs are web applications. Scheduled checks run in Traxler-controlled workers, not OpenAI; external checks run outside the hosting network. Hosted backup and security tools collect separate evidence. MOMS, SOMS, WAYWO and ITOMS each enforce their own access and own their records. Track environment, live URL, owner and release state separately from the feature map; don't infer a live instance from a design path.
+
+## 2. Agent access: allow a named transaction, not department access
+
+Each row is a **directional permission** with its own on/off switch. Proposed internal pilot candidates below are **off until an authorized administrator enables them**. No raw SOC logs, server paths or backup artifacts are returned by these summary permissions.
+
+| Caller → responder | Topic switch and allowed question | Result allowed when enabled |
+| --- | --- | --- |
+| MOMS → SOMS NOC | **Website availability:** What happened and when? | Observation window, status, coverage gaps, approved source links. |
+| MOMS → SOMS NOC | **Backup coverage:** What ran, what exists, and what was restore-tested? | Last successful files/database backup, off-host status, retained copy count if verified, current coverage and last restore test. |
+| MOMS → SOMS NOC | **Public DNS changes:** What changed in this period? | Recorded before/after public values and coverage; “no observed changes” only over the covered interval. |
+| MOMS → SOMS SOC | **Website security status:** What can staff know about this finding? | Authorized status or summary with uncertainty; no raw findings unless separately authorized and deliberately shared. |
+| SOMS NOC / SOC → ITOMS | **Applicable policy or service commitment** | Approved, versioned instruction or target applicable to that site; this does not approve action. |
+| MOMS / SOMS → WAYWO | **Related work lookup** | Authorized ticket or project references. Create/attach is a separate, explicit human action, not a query side effect. |
+
+### Controls and safeguards
+
+- **Two switches must agree:** Enable a topic on each participating agent (outbound for the requester, inbound for the responder) **and** enable that exact caller → responder → topic route. A global or per-route pause takes precedence. Treat each direction as a separate grant; disabling backup queries leaves DNS queries unchanged.
+- **Configure the grant:** Name the approved operation, tenant/company/site, permitted staff roles, data fields, maximum lookback, audience, and accountable owner. Internal only for this rollout. No wildcard tools, inherited department access, or shared admin credentials. Changes are logged and reversible.
+- **Enforce in the apps, not the prompt:** Check the staff member and calling agent at request time; validate returned fields and source links before displaying them. Unknown, not configured, denied, and no observed change are different results. Read permissions never imply the ability to modify DNS, restore a site, send a notice, or open tickets automatically.
+- **Stop recursive calls:** For the initial design, the originating agent may call the approved department once per topic, with a small total call and time budget. A responding department can read its own approved records but **cannot delegate onward** in that request. Reject repeated route/topic/site calls for the same request ID; use a finite timeout and report missing answers rather than looping. Record the originator, route, topic, scope, time and outcome in the audit trail.
+- **Example:** Traxler staff ask MOMS for one customer's site summary. MOMS may ask NOC about backup history and DNS, plus SOC about security status if enabled and relevant. It distinguishes the number of successful backup runs from the number of copies retained and from restore verification. Sample claims such as “32 retained copies” or “no observed DNS changes in 30 days” must come from the records, never from an example or missing data. See the [Managed Website SOP](managed-website-operations-sop.md).
+
+**First acceptance test:** Enable only MOMS → NOC Backup coverage for one authorized test site. Verify the same-chat answer links to the source, another site and a disabled topic are denied, a responder cannot call MOMS back, and switching the grant off blocks the same inquiry immediately. No action or notification is sent.
