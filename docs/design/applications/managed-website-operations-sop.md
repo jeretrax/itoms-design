@@ -2,6 +2,14 @@
 
 **Status: design walkthrough, not instructions for a live system.** Companion to the [ratified SOMS NOC design](email-domain-agent-work-package.md) and [Hosted Website Integrity rollout](hosted-website-integrity-rollout.md). “Run”, “send”, and “create” describe expected behavior after the relevant feature and permissions are enabled. The collection-only pilot records checks and alert matches but sends no notifications and opens no tickets automatically. No automated fixes are in scope.
 
+## Agent naming key
+
+- **MOMS Marketing Manager:** Website and SEO questions; can request only approved cross-department summaries.
+- **SOMS NOC Agent:** Infrastructure operations, public monitoring, hosting status and backup coverage.
+- **SOMS SOC Agent:** Website integrity, restricted security findings and incident review.
+
+**MOMS and SOMS are applications, not agent names.** The two initial read-only routes are **MOMS Marketing Manager → SOMS NOC Agent** for **Backup Coverage** and **Website Uptime**. Both default to off. Neither calls the SOMS SOC Agent. All three are defined roles, not proof of deployment.
+
 ## 1. Enroll and open a website
 
 An authorized NOC operator selects the company and site in SOMS, then records the approved public URLs, expected redirects and content, hosting and backup sources, check schedules, and responsible human owner. Verify the site-to-company link before saving. Configure and test alert thresholds and allowed destinations separately from check schedules. A disabled delivery rule does not disable collection.
