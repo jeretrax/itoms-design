@@ -25,7 +25,7 @@
 
 ## 2. Agent access: allow a named transaction, not department access
 
-Each row is a **directional permission** with its own on/off switch. Proposed internal pilot candidates below are **off until an authorized administrator enables them**. No raw SOC logs, server paths or backup artifacts are returned by these summary permissions.
+Each row is a **directional permission** with its own on/off switch. All rows are **off by default**. Only the two read-only examples below are in scope for the initial internal pilot; the rest are future reference, not rollout candidates. No raw SOC logs, server paths or backup artifacts are returned by these summary permissions.
 
 | Caller → responder | Topic switch and allowed question | Result allowed when enabled |
 | --- | --- | --- |
@@ -44,4 +44,9 @@ Each row is a **directional permission** with its own on/off switch. Proposed in
 - **Stop recursive calls:** For the initial design, the originating agent may call the approved department once per topic, with a small total call and time budget. A responding department can read its own approved records but **cannot delegate onward** in that request. Reject repeated route/topic/site calls for the same request ID; use a finite timeout and report missing answers rather than looping. Record the originator, route, topic, scope, time and outcome in the audit trail.
 - **Example:** Traxler staff ask MOMS for one customer's site summary. MOMS may ask NOC about backup history and DNS, plus SOC about security status if enabled and relevant. It distinguishes the number of successful backup runs from the number of copies retained and from restore verification. Sample claims such as “32 retained copies” or “no observed DNS changes in 30 days” must come from the records, never from an example or missing data. See the [Managed Website SOP](managed-website-operations-sop.md).
 
-**First acceptance test:** Enable only MOMS → NOC Backup coverage for one authorized test site. Verify the same-chat answer links to the source, another site and a disabled topic are denied, a responder cannot call MOMS back, and switching the grant off blocks the same inquiry immediately. No action or notification is sent.
+### Initial internal pilot: two read-only routes
+
+1. **MOMS → NOC · Backup coverage:** Return last verified successful backup time, files/database coverage, off-host status and last restore test (or unknown).
+2. **MOMS → NOC · Website uptime:** Return latest observed public status, check time and monitoring coverage for that customer site (or unknown).
+
+Use one authorized test site and named Traxler staff. No raw logs, backup files, security queries, DNS queries, writes, ticket creation, notifications, or onward agent calls. Both routes start disabled and can be turned on individually for the test, then revoked individually. Verify unrelated customer sites are denied and disabling one topic doesn't affect the other. Nothing is live by virtue of this design update.
