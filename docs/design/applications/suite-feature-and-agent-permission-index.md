@@ -2,6 +2,18 @@
 
 **Status:** Working index of agreed capabilities and proposed access controls, not a deployment inventory or grant of access. No inter-agent route is turned on by this document. Update the two registers together when a feature or permitted transaction changes. The ratified SOMS schedules and pilot limits remain in the [monitoring work package](email-domain-agent-work-package.md).
 
+## Agent naming key
+
+MOMS and SOMS are **applications**. The agent plan defines three distinct roles for this workflow, none deployed by this design:
+
+| Agent role | Home | What it answers |
+| --- | --- | --- |
+| **MOMS Marketing Manager** | MOMS | Website design and SEO, and approved cross-department queries on behalf of Traxler staff. |
+| **SOMS NOC Agent** | SOMS · Network Operations | Public availability, hosting and backup coverage. |
+| **SOMS SOC Agent** | SOMS · Security Operations | Website integrity and security findings, with separate permissions. |
+
+For the pilot, **Backup Coverage** and **Website Uptime** go from the **MOMS Marketing Manager** to the **SOMS NOC Agent**. Neither routes to the **SOMS SOC Agent**. Both start off.
+
 ## 1. Feature sitemap: what we can do and where it belongs
 
 | Feature or function | Application and location | Authoritative record / scope |
@@ -29,10 +41,10 @@ Each row is a **directional permission** with its own on/off switch. All rows ar
 
 | Caller → responder | Topic switch and allowed question | Result allowed when enabled |
 | --- | --- | --- |
-| MOMS → SOMS NOC | **Website availability:** What happened and when? | Observation window, status, coverage gaps, approved source links. |
-| MOMS → SOMS NOC | **Backup coverage:** What ran, what exists, and what was restore-tested? | Last successful files/database backup, off-host status, retained copy count if verified, current coverage and last restore test. |
-| MOMS → SOMS NOC | **Public DNS changes:** What changed in this period? | Recorded before/after public values and coverage; “no observed changes” only over the covered interval. |
-| MOMS → SOMS SOC | **Website security status:** What can staff know about this finding? | Authorized status or summary with uncertainty; no raw findings unless separately authorized and deliberately shared. |
+| MOMS Marketing Manager → SOMS NOC Agent | **Website availability:** What happened and when? | Observation window, status, coverage gaps, approved source links. |
+| MOMS Marketing Manager → SOMS NOC Agent | **Backup coverage:** What ran, what exists, and what was restore-tested? | Last successful files/database backup, off-host status, retained copy count if verified, current coverage and last restore test. |
+| MOMS Marketing Manager → SOMS NOC Agent | **Public DNS changes:** What changed in this period? | Recorded before/after public values and coverage; “no observed changes” only over the covered interval. |
+| MOMS Marketing Manager → SOMS SOC Agent | **Website security status:** What can staff know about this finding? | Authorized status or summary with uncertainty; no raw findings unless separately authorized and deliberately shared. |
 | SOMS NOC / SOC → ITOMS | **Applicable policy or service commitment** | Approved, versioned instruction or target applicable to that site; this does not approve action. |
 | MOMS / SOMS → WAYWO | **Related work lookup** | Authorized ticket or project references. Create/attach is a separate, explicit human action, not a query side effect. |
 
@@ -50,7 +62,7 @@ Use a shared permission registry rather than hard-coding the first two routes as
 
 ### Initial internal pilot: two read-only routes
 
-1. **MOMS → NOC · Backup coverage:** Return last verified successful backup time, files/database coverage, off-host status and last restore test (or unknown).
-2. **MOMS → NOC · Website uptime:** Return latest observed public status, check time and monitoring coverage for that customer site (or unknown).
+1. **MOMS Marketing Manager → SOMS NOC Agent · Backup coverage:** Return last verified successful backup time, files/database coverage, off-host status and last restore test (or unknown).
+2. **MOMS Marketing Manager → SOMS NOC Agent · Website uptime:** Return latest observed public status, check time and monitoring coverage for that customer site (or unknown).
 
 Use one authorized test site and named Traxler staff. No raw logs, backup files, security queries, DNS queries, writes, ticket creation, notifications, or onward agent calls. Both routes start disabled and can be turned on individually for the test, then revoked individually. Verify unrelated customer sites are denied and disabling one topic doesn't affect the other. Nothing is live by virtue of this design update.
