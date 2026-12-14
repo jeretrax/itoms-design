@@ -45,6 +45,24 @@ Use the same MOMS and SOMS interfaces for Traxler's own operations and work Trax
 - **Switching resets scope.** Recheck authorization and do not reuse a previous company's data, pending action, or chat tool context as evidence for the newly selected company. Portfolio-wide questions must be explicit and limited to eligible companies. The existing inter-agent pilot stays off by default, single-site and read-only.
 - **Design test:** Give a sample owner access to two fictional sister companies, and give an agency access to just one. The owner can switch or see the permitted roll-up. The agency cannot see totals, search results, backup details, or ticket links for the other company. Revoke one grant and verify it disappears without moving or duplicating records.
 
+### Sample portfolio — fictional data
+
+**Harbor Group** is an example portfolio, not a third company. Traxler is the service provider for both sites. Values below are fixture data, not live measurements or access grants.
+
+| Company selected | Site | SOMS work view | MOMS work view |
+| --- | --- | --- | --- |
+| Harbor Fabrication | fabrication.example | Up; last successful off-host backup covered files and database; last verified restore Dec. 1. | Review draft title for the services page. |
+| Harbor Field Services | field-services.example | Uptime unknown because the latest check was missed; last backup partial (database not confirmed). | Contact page improvement waiting for review. |
+| Traxler internal (outside Harbor portfolio) | traxler-internal.example | Up; last backup status unknown in this fixture. | Internal homepage review. |
+
+| Viewer | What the selector and roll-up show |
+| --- | --- |
+| Traxler operator with explicit grants for all three | Can switch between both client companies and its own internal company. Harbor portfolio roll-up still includes only the two Harbor rows; Traxler internal is not a third Harbor company. |
+| Harbor owner with access to both daughter companies (future customer view) | Sees two eligible companies and one monitoring/backup attention item in the sample roll-up; can open either site. |
+| Agency with access only to Harbor Fabrication (future customer view) | Sees Harbor Fabrication only; the other company is absent from the selector, totals, search and linked records. |
+
+**Expected handoff:** A Traxler operator selects Harbor Fabrication in MOMS and asks about backups. With the sample read-only route enabled in a test only, NOC returns Fabrication's scoped backup facts. Switching to Harbor Field Services must not reuse the first answer or treat a partial backup as complete. Turning the route off leaves the site views available to authorized users but blocks the cross-agent query.
+
 ## 2. Agent access: allow a named transaction, not department access
 
 Each row is a **directional permission** with its own on/off switch. All rows are **off by default**. Only the two read-only examples below are in scope for the initial internal pilot; the rest are future reference, not rollout candidates. No raw SOC logs, server paths or backup artifacts are returned by these summary permissions.
