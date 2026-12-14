@@ -30,6 +30,28 @@ Reuse Internet Domain OBJ-IDN-0001, Company OBJ-CMP-0001, Observation OBJ-OBS-00
 4. **Recheck:** Use the same domain/check to append new evidence. Link prior evidence rather than rewriting it. Verified result updates the review context but never silently closes a Case or marks a Policy compliant.
 5. **Channels:** One application service and tool authorization model. Web and later email/Teams are separate policy boundaries, with separate technical connectors. Internal chat, verified email reply and Teams mention can call explain, history, recheck or schedule recheck subject to authorization and audience. Thread metadata is context, not identity. Only permitted context enters model calls; deterministic evaluators own verdicts.
 
+## SOMS public-facing monitor catalog — scope ratified 2026-12-14
+
+The product owner confirmed the list below as the SOMS NOC public-facing monitoring scope. Ratification covers the catalog and pilot behavior, not deployment or approval to execute additional live checks. This section governs the collection-only pilot where older text describes future alerting or notification behavior. It expands the roadmap, not the existing DNS engineering slice. No new canonical object types are introduced.
+
+| Type | Monitor | Record in SOMS |
+| --- | --- | --- |
+| Web availability | Website uptime, every 15 minutes | External HTTPS status, redirect and final URL, expected content, and check time. A maintenance page returning 200 is not a pass. |
+| Web history | Website Archive / Website Downloader | Dated, replayable public captures in Traxler-controlled storage; partial or failed capture shown explicitly. Separate schedule; cadence not yet selected. Scheduled Browsertrix collector, internal ReplayWeb.page viewer. |
+| Web performance | Website performance | Response latency, browser page-load timing where measured, and trends against an explicit baseline. |
+| Web function | Visitor journeys | Approved key pages and controlled form test through to the approved receiving inbox or CRM. A browser success screen is not proof of receipt. |
+| Web change | Unexpected public changes | Redirect or content changes, visible spam or defacement indicators, linked to the source capture; not a malware verdict. |
+| Domain infrastructure | Public DNS | Observed A/AAAA, CNAME and NS answers as applicable, TTL when available, and before/after values. |
+| Domain infrastructure | Domain and TLS continuity | Verified domain expiration where available, certificate expiry and hostname match. Unknown or unavailable dates stay unknown. |
+| Mail configuration | Domain Monitoring: mail DNS | MX, SPF, DKIM for configured selectors, and DMARC; retain observed values and changes. Missing selector configuration is not absence. |
+| Mail function | Mail delivery | Approved test mailboxes and observed receipt; a separate check from DNS. |
+| Public services | Public endpoints | Reachability of approved customer portal, hosted application, or VPN service endpoints; not proof of login or downstream function. |
+| Monitoring coverage | Monitor health | Scheduled time, attempt, last success, next due time and passed/failed/partial/missed outcomes. Missed or incomplete observations cannot count as healthy. |
+
+**Pilot behavior:** Start with internal and authorized customer domains, website uptime, and public/mail DNS history. Store all scheduled results as scoped SOMS history; preserve observed values, timestamps, check identity and version, and last successful observation. Report check coverage alongside pass rate, and first observed failure and verified recovery without inferring exact onset between checks. Other cadences are configured separately; no 15-minute cadence is implied except website uptime. Planned additional checks need bounded work packages and authorized inputs before activation.
+
+**Handoffs:** The runtime schedules and performs checks without AI. The existing SOMS NOC agent reviews coverage and exceptions; no new agent deployment. Each saved record supports authorized manual **Create WAYWO ticket** or **Add to existing ticket** with the original source reference; no copying restricted evidence or automatic ticket creation. Record results in SOMS only for now. Alert Rules may hold configurable delivery channels and destinations independently of the scheduler; leave notifications and automatic escalation disabled. This update neither applies a migration nor activates a schedule.
+
 ## Implementation surfaces and dependencies
 
 Reuse the WAYWO interaction and Entra sign-in patterns, not its data/schema or runtime identity. Target a SOMS API and worker for operational monitoring, with scoped ITOMS evidence and WAYWO work contracts. Use server-authorized Postgres writes; use tenant isolation and least-privilege identities. First commit is a synthetic, in-memory browser prototype within the application repo. It does not provision Azure or call DNS, Postgres, Microsoft 365 or WAYWO. Next build slices: verified DNS collector + persisted run history; scheduler and monitor health; approved real evidence/work link APIs; channel adapters. Use configured retention and Information Guard review before ingesting message content or reports. DMARC aggregate reports follow the DNS slice; out of scope now: mailbox reading for evidence, real test messages, active SMTP probes, auto DNS changes, generalized monitoring and live deployment.
