@@ -20,6 +20,13 @@ Status: proposed rollout plan, not a production activation. The ratified [public
 - Show **verified recoverable**, **backed up but restore not yet verified**, **partial or stale**, or **unknown/not covered** with the supporting job and test records. A files-only copy does not cover a WordPress database; an inaccessible backup is not verified.
 - The NOC agent can answer coverage questions from SOMS without unrestricted shell access. SOC can review permitted file change evidence; backups are maintained by the hosting system, with separate authorization for creating, downloading, modifying, deleting, or restoring backup artifacts as applicable.
 
+## Managed website view: backup, scan and cleanup
+
+- **Daily Backup History (NOC):** Show one record per scheduled night, including missing or failed runs, coverage of files and database, off-host copy status and latest verified restore date. Don't count missing runs as successes or imply every backup was restore-tested.
+- **Run Security Check (SOC):** An authorized user may request an on-demand scan through the approved site scanner, such as Wordfence, once connected. Report the scan timestamp, scope and status, with findings linked for review. Show incomplete, stale or unavailable explicitly; “no findings” is not proof that a site is clean. Scanning does not repair or delete files.
+- **Review and clean up (SOC / authorized technician):** For a confirmed finding, preserve the relevant files/logs and confirm a rollback path. Prepare a site-scoped remediation plan, including the proposed tool and effect. A human approves production action; a technician carries out targeted repair, replacement or quarantine using the appropriate approved tool. Re-scan, verify public site and key functions, and record what changed, who approved it and what was verified. If the finding is unclear or rollback unavailable, escalate for human review instead of allowing autonomous changes.
+- Manual **Create WAYWO ticket** and **Add to existing ticket** can link authorized evidence. No automatic cleanup, blanket deletions, production restores, or new customer service commitments are implied. Approved cleanup capability is distinct from what any current hosting agreement includes.
+
 ## Rollout order and sign-off
 
 1. **Inventory, read-only:** Confirm the hosting owner, currently installed scanner and logging tools, backup frequency and retention, most recent successful job, most recent verified restore, and an approved off-host destination. Do not disable or duplicate existing protections.
