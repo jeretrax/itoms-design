@@ -25,7 +25,8 @@ For the pilot, **Backup Coverage** and **Website Uptime** go from the **MOMS Mar
 | Public DNS, mail DNS, domain and TLS, mail delivery | SOMS NOC → Monitoring → Domains | Public and mail DNS history at least daily; known-selector DKIM only. Domain/TLS continuity and synthetic mail delivery are separate checks. DNS settings are not proof of delivery. |
 | Monitor health and alert routing | SOMS NOC → Monitoring → Check History / Alert Rules | Due vs. run, last verified observation, unknown/missed status, and configurable destinations. Pilot records only, no delivery or auto-ticketing. |
 | Site hosting and backup coverage | SOMS NOC → Managed Websites → Monitoring / Daily Backup History | Hosting system produces nightly files-plus-database copies off-host. SOMS records coverage, retention, last backup, and last verified restore separately. |
-| Hosted website integrity and security | SOMS SOC → Hosted Website Integrity | Restricted file-change evidence, scanner findings and incident review. Human-authorized cleanup only. |
+| Microsoft 365 connected inventory | SOMS SecOps → Monitors → Connected Inventory | Read-only tenant inventory and change evidence; start with Enterprise Applications. |
+| Hosted website integrity and security | SOMS SecOps → Monitors → Hosted Website Integrity | Restricted file-change evidence, scanner findings and incident review. Human-authorized cleanup only. |
 | Website design and SEO | MOMS → Website & SEO | Page and authorized source comparisons, design drafts, technical SEO recommendations, approved changes and performance tracking. Paid media is a separate optional service; spend requires approval. |
 | Ticket, radar item, project, time or handoff | WAYWO → Service Desk / Work / Projects / Time | Work, ownership, time, and status. **Create ticket / Add to existing** from every authorized SOMS record. Time Nanny captures proposed time; Time Sentiment reviews confirmed effort against approved goals. |
 | Policies, service commitments, audits and evidence | ITOMS → Governance / Audit Readiness | Approved policy, control, scope, risks, commitments and selected evidence links. Not a raw SOC or monitoring feed. |
@@ -105,3 +106,26 @@ Use one authorized test site and named Traxler staff. No raw logs, backup files,
 - **SOMS:** link independent observations and service verification. Compare record, value and timing to planned scope; unmatched drift is unexplained pending review. No live monitoring schedule or automatic remediation changes are made by this design.
 
 **Illustrative Zero/Six request, not a submission:** An external web vendor asks for the entire account. The questionnaire identifies a temporary landing page and a possible single A-record update. The hostname and new IP are unconfirmed. Verify web and mail dependencies before approval, even if MX settings are untouched. A transfer, an ongoing hosting engagement, or broader delegated access is not implied by the one-record request.
+
+## SOMS SecOps — workflow-first sketch
+
+**Proposed layout, not a build or deployment.** SecOps is the SOMS workspace; the SOMS SOC Agent monitors and reviews within it. Keep the selected company and tenant visible on every screen.
+
+```text
+SOMS / SecOps                        Company ▸ Tenant
+-----------------------------------------------------
+Workflow   | Pick up: What needs review?  → Open item
+           | Pick a part: Monitors · Findings · Investigations
+Monitors   | Connected Inventory · Hosted Website Integrity
+Findings   | Flagged changes with evidence and review status
+Investigations | Related findings, verified facts and linked work
+Settings   | Connections, monitor schedules and alert delivery
+```
+
+**Workflow opens first, not Dashboard.** Open an item to see why it needs attention, the supporting record, and the next available step. You can also jump straight to any monitor. Not every observation becomes a finding, and not every finding needs a ticket.
+
+**Same layout for every monitor:** current state, change history, last run and run history, and items needing review. A missed run means current state is unknown, not “no change.”
+
+**First monitor:** `SOMS → SecOps → Monitors → Connected Inventory → Microsoft 365`. Start with a read-only Enterprise Applications list. App Registrations and Devices are separate views to add later, not part of the initial list. Treat the first inventory as a baseline. For example: a new app permission appears in Change History; a review rule may route it to Findings; the reviewer opens the source evidence and can create or add to a WAYWO ticket if follow-up is needed. A grant shows what the app can access, not what it actually accessed.
+
+SOMS owns monitoring and evidence, ITOMS sets policy, and WAYWO tracks follow-up. No new canonical objects, scheduled jobs, notifications, automatic tickets, changes to access, or remediation are enabled by this sketch.
