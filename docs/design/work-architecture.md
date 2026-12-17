@@ -1,5 +1,7 @@
 # ITOMS Work Architecture
 
+> **Effective 2026-12-17 — [ADR-0011](../../adr/ADR-0011-product-responsibility-boundaries.md):** The general execution model is retained for reference and interoperability. ITOMS implements only management/governance workflows such as policy approval, acknowledgement, evidence review, assessment and risk decisions. PSA, ticket, project/task, time, technician session and change execution belong to WAYWO.
+
 **Status:** Proposed
 
 **Purpose:** Define how ITOMS helps people perform, continue, coordinate, and improve real business work without forcing that work into a rigid automation sequence.

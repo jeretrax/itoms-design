@@ -1,5 +1,7 @@
 # ITOMS Control Monitoring Architecture
 
+> **Effective 2026-12-17 — [ADR-0011](../../adr/ADR-0011-product-responsibility-boundaries.md):** Historical/shared contract reference. SOMS owns the monitoring runtime and technical observation/evaluation. ITOMS may consume authorized evidence and retain its own attributable assessment; no collectors, scheduling, alerts or telemetry dashboards are ITOMS backlog.
+
 **Status:** Proposed
 
 **Purpose:** Define the reusable architecture by which ITOMS continuously observes technology and operations, evaluates expected conditions, creates actionable conclusions, guides remediation, verifies results, preserves evidence, and communicates historical posture.

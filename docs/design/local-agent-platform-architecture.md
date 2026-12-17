@@ -1,5 +1,7 @@
 # ITOMS Local Agent Platform Architecture
 
+> **Effective 2026-12-17 — [ADR-0011](../../adr/ADR-0011-product-responsibility-boundaries.md):** Historical cross-product reference. Agent runtime, support app, dispatch, update rings and edge execution are out of ITOMS scope. Preserve canonical device identity and scoped source references. Monitoring-side inputs belong with SOMS; technician work belongs with WAYWO or existing tooling.
+
 **Status:** Proposed
 
 **Purpose:** Define the trusted endpoint and edge presence through which ITOMS identifies Devices, observes local condition, preserves bounded history, supports disconnected operation, performs authorized work, and assists a person even when cloud connectivity is unavailable.

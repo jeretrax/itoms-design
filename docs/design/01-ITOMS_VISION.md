@@ -1,21 +1,16 @@
 # ITOMS Vision
 
-**Status:** Proposed  
-**Purpose:** Define the enduring product direction for ITOMS.
+**Status:** Active product boundary under [ADR-0011](../../adr/ADR-0011-product-responsibility-boundaries.md).  
+**Purpose:** Give executives, managers, and GRC teams a clear view of what IT owes the business and what can be proven.
 
-ITOMS is an IT operating system and operational control plane that connects the full customer lifecycle: discovery, assessment, onboarding, management, support, governance, improvement, and offboarding.
+ITOMS is the management and governance product for IT operations. It retains the company, site, asset, resource, service, and responsibility context that makes policy, compliance, evidence and decisions meaningful. It tracks what's expected, adopted, assigned, assessed, and still unresolved across the customer lifecycle; it does not run that lifecycle's technician work.
 
-The platform centers work on the customer's operational graph rather than on disconnected tool records. People, companies, locations, assets, identities, applications, services, policies, risks, evidence, costs, and work remain related and understandable in business context.
+## Core product scope
 
-## Intended outcomes
-
-- Give each role a workspace organized around the work they need to accomplish.
-- Maintain one durable operational model across MSP and customer teams.
-- Turn observations and technical signals into decisions, accountable work, and measurable outcomes.
-- Preserve provenance, history, relationships, and evidence.
-- Support SaaS, co-managed, federated, and secure self-hosted operating models.
+- Executive and manager dashboards: service commitments, ownership, current/planned/target posture, and actions requiring a decision.
+- Company/site context, assets and service relationships, Resource Access Manager for intended access and approvals.
+- Policy plans, policy adoption and acknowledgement, compliance plans and versioned framework checklists, audit response preparation, manual evidence, assessment, and risk decisions.
 
 ## Product boundary
 
-ITOMS may coordinate existing PSA, RMM, documentation, security, finance, and cloud platforms before replacing any of their specialized functions. It is not an accounting general ledger and does not expose credentials or unrestricted technician data through customer-facing experiences.
-
+**WAYWO** owns the PSA and work execution: tickets, queues, dispatch, time, support sessions and change execution. **SOMS** owns monitoring: collection, signals, alerts and technical verification. ITOMS links to authorized status and evidence and can hand off work without owning those consoles. It must remain useful without either integration.

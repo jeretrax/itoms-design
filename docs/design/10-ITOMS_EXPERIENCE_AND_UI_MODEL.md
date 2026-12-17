@@ -1,5 +1,7 @@
 # ITOMS Experience and UI Model
 
+> **Effective 2026-12-17 — [ADR-0011](../../adr/ADR-0011-product-responsibility-boundaries.md):** The ITOMS front door is executive and manager oversight, services, resource access intent, policy adoption, compliance, evidence and audit response. Operational queues, dispatch, technician and telemetry views below are not ITOMS delivery requirements. Use authorized summaries and handoffs to WAYWO/SOMS; use the abridged posture dashboard as the ordinary management view.
+
 **Status:** Proposed
 
 ITOMS navigation is centered on the user's role, current position, responsibilities, and next meaningful action. Object-centric lists remain available without becoming the whole application.
@@ -7,7 +9,7 @@ ITOMS navigation is centered on the user's role, current position, responsibilit
 ## Experience structure
 
 - A persistent application shell supports tenant and workspace context.
-- A Workspace presents the current Work Function and resumable Work Session without becoming the canonical Work Session record.
+- A Workspace presents the current governance or management function. Technician Work Sessions are linked from WAYWO.
 - Each workspace or capability area may provide contextual sub-navigation without becoming a separate data silo.
 - Journey or workflow banners show current stage, blockers, ownership, and next steps.
 - Navigation may follow work across objects, organizations, documents, and applications while preserving previous, current, and next work items.
@@ -27,9 +29,9 @@ ITOMS navigation is centered on the user's role, current position, responsibilit
 
 Customer-facing views explain what is happening, why it matters, what is needed from the customer, and what happens next while keeping credentials and technician-only details hidden.
 
-Monitoring experiences are work-first: they emphasize meaningful changes, investigation, remediation, verification, and collection health rather than requiring users to watch raw telemetry. A posture summary must explain the condition, supporting Evidence, applicable Control or expectation, responsible party, first-seen time, and last verification to the extent permitted. Summary access never grants access to restricted Evidence or Incident detail.
+ITOMS shows scoped summaries from SOMS with source, evidence, expectation, accountable party, and latest verification, subject to authorization. Technical investigation and collection health views remain in SOMS.
 
-Authorized administrative views may expose observations, evaluation state, Findings, Attention Items, Evidence, and configuration. Final names such as “Work Mode” and “Data Mode,” their navigation placement, and their permission behavior remain future Interface Architecture decisions.
+Administrative views expose ITOMS settings and assessment context, not technician dispatch or telemetry administration.
 
 The GRC Scorecard presents Control Domain and Framework views over the same records, with Current, Planned, and Target percentages side by side. It also shows underlying state counts and makes the calculation scope, date, and policy discoverable. Drill-down preserves context from scorecard to Requirement, Control, Control Implementation, Evidence, Assessment Result, Finding, Remediation, and related Task or Project. Planned values must be visually and semantically distinguishable from assessed Current Posture.
 

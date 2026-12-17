@@ -1,5 +1,7 @@
 # ADR-0007 — Control Monitoring and Email & Domain Security
 
+> **Product placement superseded 2026-12-17 by [ADR-0011](ADR-0011-product-responsibility-boundaries.md).** Reusable design concepts and history are retained; this is not authority to build the execution runtime in ITOMS.
+
 Status: Accepted
 
 ## Decision

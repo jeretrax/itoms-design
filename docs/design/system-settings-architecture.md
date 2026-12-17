@@ -1,5 +1,7 @@
 # ITOMS System Settings Architecture
 
+> **Effective 2026-12-17 — [ADR-0011](../../adr/ADR-0011-product-responsibility-boundaries.md):** ITOMS settings govern its own tenant, policies, permissions, audit and evidence boundaries. Runtime control planes for technician execution, monitoring, agent enrollment, jobs and update rings are not ITOMS deliverables.
+
 **Status:** Proposed
 
 **Purpose:** Define System Settings as the configuration and enforcement control plane of an ITOMS installation, including the Information Guard realm and its AI Sentinel capability.

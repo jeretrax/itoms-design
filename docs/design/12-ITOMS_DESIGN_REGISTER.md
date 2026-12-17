@@ -48,6 +48,14 @@ List the canonical design document(s), functional specification(s), workflow(s),
 
 ## Active Design Notes
 
+### DR-012 — Narrow ITOMS and reassign execution across products
+
+**Status:** Accepted  
+**Effective:** 2026-12-17  
+**Decision:** ITOMS is executive and management oversight with GRC, policy adoption, service commitments, and evidence-backed assessment. PSA, technician work, time and operational changes move to WAYWO at the design level. Monitoring, telemetry, technical checks and alerts move to SOMS at the design level. Local-agent/support execution is not on the ITOMS roadmap. Keep scoped summaries, evidence, stable identifiers and links instead of copying external consoles.  
+**Implementation gate:** No ITOMS Engineering Work Package may reintroduce these execution features. This entry records ownership reassignment, not completed deployment.  
+**Canonical decision:** [ADR-0011](../../adr/ADR-0011-product-responsibility-boundaries.md).
+
 ### DR-011 — Canonical Ontology v1 and Atlas Integration Gates
 
 **Status:** Proposed

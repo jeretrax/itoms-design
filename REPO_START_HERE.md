@@ -1,5 +1,7 @@
 # ITOMS Repository Start Here
 
+> **Product scope gate:** [ADR-0011](adr/ADR-0011-product-responsibility-boundaries.md) governs what belongs in ITOMS. Archived and cross-product execution designs are reference only. Do not plan, engineer, or backfill WAYWO/SOMS execution capabilities as ITOMS features.
+
 ## Mandatory read order
 
 Any developer, AI coding assistant, agent, automation, or reviewer working in this repository MUST read these files before creating or changing ITOMS concepts, schema, UI, workflows, or documentation:

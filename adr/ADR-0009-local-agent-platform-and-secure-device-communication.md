@@ -1,5 +1,7 @@
 # ADR-0009: Local Agent Platform and Secure Device Communication
 
+> **Product placement superseded 2026-12-17 by [ADR-0011](ADR-0011-product-responsibility-boundaries.md).** Reusable design concepts and history are retained; this is not authority to build the execution runtime in ITOMS.
+
 **Status:** Accepted
 
 **Date:** 2026-09-21

@@ -1,5 +1,7 @@
 # ITOMS Email & Domain Security Specification
 
+> **Effective 2026-12-17 — [ADR-0011](../../../adr/ADR-0011-product-responsibility-boundaries.md):** Historical reference; monitoring execution is assigned to SOMS. ITOMS retains the linked domain record, expected conditions, and scoped summarized evidence.
+
 **Status:** Proposed
 
 **Purpose:** Define the first concrete Security Monitoring capability and vertical slice of [Control Monitoring Architecture](../control-monitoring-architecture.md).

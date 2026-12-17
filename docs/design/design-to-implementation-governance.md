@@ -1,5 +1,7 @@
 # ITOMS Design-to-Implementation Governance Handoff
 
+> **Effective 2026-12-17 — [ADR-0011](../../adr/ADR-0011-product-responsibility-boundaries.md):** Every Engineering Work Package must name the owning product. Reject ITOMS scopes that implement PSA/technician execution, monitoring runtime, or agent/support infrastructure. Interface/summary work may stay in ITOMS, and runtime work must be handed to WAYWO, SOMS, or a separately approved shared platform.
+
 **Status:** Proposed
 
 **Purpose:** Formalize a specification-driven workflow with bidirectional traceability from design to implementation and from implementation discoveries back into canonical design.

@@ -1,5 +1,7 @@
 # ITOMS Service Management and GRC Separation
 
+> **Effective 2026-12-17 — [ADR-0011](../../adr/ADR-0011-product-responsibility-boundaries.md):** ITOMS service management means commitments, responsibility, exceptions, and delivery summaries. WAYWO owns the delivery work records and queues; SOMS owns operational monitoring. A service relationship or a completed ticket does not satisfy a GRC control.
+
 ## Design decision
 
 IT Service Management and Governance, Risk & Compliance are separate management functions in ITOMS.

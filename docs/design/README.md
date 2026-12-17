@@ -1,5 +1,7 @@
 # ITOMS Master Design Index
 
+> **Effective 2026-12-17 — [ADR-0011](../../adr/ADR-0011-product-responsibility-boundaries.md):** Apply this product boundary before the reading order. The Work, Local Agent and Control Monitoring specs retain reusable concepts and interface context, not an ITOMS runtime mandate. Use the abbreviated service/GRC dashboards for active ITOMS experience design. The massive ITSM landscape is catalog reference only.
+
 **Status:** Active
 
 **Purpose:** Define the reading order and stable structure of the ITOMS master design.
@@ -15,8 +17,8 @@ Read `REPO_START_HERE.md` before this directory. Root registries and canonical r
 5. [`work-architecture.md`](work-architecture.md) — Work Functions, flexible Workflows, Work Sessions, guidance, handoffs, exceptions, outcomes, and selective automation.
 6. [`asset-architecture.md`](asset-architecture.md) — explicit ownership, temporal custody and deployment, provider service hardware, external-system placement, and inventory scope.
 7. [`system-settings-architecture.md`](system-settings-architecture.md) — installation control plane, configuration realms, Information Guard, Channels, AI Sentinel, and restrictive enforcement defaults.
-8. [`local-agent-platform-architecture.md`](local-agent-platform-architecture.md) — cross-platform Device Agent, Support App, secure communication, local history, offline operation, controlled execution, recovery, and edge relationship.
-9. [`control-monitoring-architecture.md`](control-monitoring-architecture.md) — reusable collection, observation, evaluation, Finding, remediation, verification, Evidence, and historical-posture architecture.
+8. [`local-agent-platform-architecture.md`](local-agent-platform-architecture.md) — historical cross-product reference; not ITOMS delivery scope.
+9. [`control-monitoring-architecture.md`](control-monitoring-architecture.md) — SOMS runtime and shared evidence interface reference; not an ITOMS runtime.
 10. [`grc-architecture.md`](grc-architecture.md) — unified Framework-to-Remediation traceability, manual assessment, Evidence, and Current/Planned/Target posture.
 11. [`compliance-driver-analyzer.md`](compliance-driver-analyzer.md) — private-enclave driver discovery, plain-language requirement interpretation, questionnaire workflows, service coverage mapping, and customer/prospect communication.
 12. [`03-ITOMS_GLOSSARY_MODEL.md`](03-ITOMS_GLOSSARY_MODEL.md) — terminology governance.
@@ -35,7 +37,7 @@ Read `REPO_START_HERE.md` before this directory. Root registries and canonical r
 - [`canonical-ontology-v1.md`](canonical-ontology-v1.md) — proposed shared IT Visualized / Atlas vocabulary reconciled to existing ITOMS IDs, with definition/instance boundaries and canonical extensions under ADR-0010.
 - [`atlas-itoms-schema-contract-v1.md`](atlas-itoms-schema-contract-v1.md) — proposed versioned references, snapshots, derivatives, private Compliance Driver Analyzer handoff, promotion gates and conformance checks. Executable transport contracts live in [`contracts/`](../../contracts/README.md); entity definitions remain in the root registries.
 
-- [`applications/email-domain-security.md`](applications/email-domain-security.md) — initial Security Monitoring vertical slice for DNS, SPF, DKIM, DMARC, Sending Sources, posture, Findings, and guided remediation.
+- [`applications/email-domain-security.md`](applications/email-domain-security.md) — historical monitoring vertical slice; execution assigned to SOMS.
 - [`mockups/grc-solutions-landscape-summary.html`](mockups/grc-solutions-landscape-summary.html) — accepted target experience and capability-coverage goal for the complete GRC policy, procedure, control, implementation, evidence, assessment, remediation, service, work, and reporting landscape.
 - [`templates/engineering-work-package-template.md`](templates/engineering-work-package-template.md) — placeholder-only governed handoff from approved design to implementation.
 
