@@ -48,6 +48,13 @@ List the canonical design document(s), functional specification(s), workflow(s),
 
 ## Active Design Notes
 
+### DR-014 — Company switching, department scope and explicit policy assignment
+
+**Status:** Accepted design direction  
+**Decision:** Resolve a stable company and product identity, enforce company and department authorization server-side, and publish parent policy versions through explicit scoped assignments. Department scope is not a framework assessment boundary by itself.  
+**Incorporated into:** [Company switching, department scope, and shared policies](company-department-scope-and-policy-assignment.md).  
+**Implementation status:** Separately tracked pilot work; no live memberships, migration, or rollout implied.
+
 ### DR-013 — One GRC Catalog with type views
 
 **Status:** Accepted  

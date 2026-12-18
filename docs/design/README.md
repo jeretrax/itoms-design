@@ -34,6 +34,8 @@ Read `REPO_START_HERE.md` before this directory. Root registries and canonical r
 
 ## Detailed specifications
 
+- [`company-department-scope-and-policy-assignment.md`](company-department-scope-and-policy-assignment.md) — company and department boundaries, explicit parent policy assignment, cross-product selectors, and pilot acceptance checks.
+
 - [`canonical-ontology-v1.md`](canonical-ontology-v1.md) — proposed shared IT Visualized / Atlas vocabulary reconciled to existing ITOMS IDs, with definition/instance boundaries and canonical extensions under ADR-0010.
 - [`atlas-itoms-schema-contract-v1.md`](atlas-itoms-schema-contract-v1.md) — proposed versioned references, snapshots, derivatives, private Compliance Driver Analyzer handoff, promotion gates and conformance checks. Executable transport contracts live in [`contracts/`](../../contracts/README.md); entity definitions remain in the root registries.
 
