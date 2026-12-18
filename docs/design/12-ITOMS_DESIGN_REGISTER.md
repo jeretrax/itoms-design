@@ -48,6 +48,16 @@ List the canonical design document(s), functional specification(s), workflow(s),
 
 ## Active Design Notes
 
+### DR-013 — One GRC Catalog with type views
+
+**Status:** Accepted  
+**Effective:** 2026-12-18 (America/Chicago)  
+**Decision:** Keep a single reference catalog with Frameworks as its default and four types: Frameworks, Requirements, Policies, and Controls. Search may span all types; explicitly selecting All types shows the combined view. Opening a Framework keeps its Requirements together. Keep the Company Adoptions tree separate and scoped to the selected company, with Framework Plans and Individual Adoptions.  
+**Canonical impact:** View and terminology clarification only. No new Object IDs, Primary Domains, or evidence retention rules. Starting an adoption does not satisfy a Requirement.  
+**Incorporated into:** [GRC Architecture](grc-architecture.md#company-adoptions-and-catalog) and [Master Glossary](../../itoms_glossary.html#grc).  
+**Implementation status:** This decision records approval of the design, not a deployed release.
+
+
 ### DR-012 — Narrow ITOMS and reassign execution across products
 
 **Status:** Accepted  

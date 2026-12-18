@@ -197,11 +197,30 @@ Company Adoptions
 
 A framework plan expands to the source Framework version and its Requirement checklist. Show what is applicable, still needs scoping, or is not applicable; never hide a source requirement just because a suggested policy was not adopted. A scoped row opens the linked Policies, Procedures, Control Implementations, Evidence, and Assessment Results. Individual adoptions are not one-item plans; they reference the same company records if later linked to a framework. Retain company and site context across navigation. Records with multiple links remain single records.
 
-### Catalog entry points
+### Catalog definition and browsing
 
-Offer three primary entry points: **Frameworks** (a source baseline with Requirements), **Requirements** (individual obligations or outcomes a company can take on), and **Policies** (templates or rules a company can choose to adopt). Also expose **Controls** as a browseable safeguard library. A Control can be selected as a starting point, but activating it means recording a scoped Control Implementation, not adopting an unscoped checkbox. Procedures, evidence examples, and related questions appear under relevant items instead of competing as adoption types.
+**Ratified 2026-12-18 (America/Chicago).** The **Catalog** is one searchable reference library for what a company *could* adopt or implement. It is not a list of what the company already uses. **Company Adoptions** is the separate company-scoped view of what it has chosen and how that choice is progressing. See [DR-013](12-ITOMS_DESIGN_REGISTER.md#dr-013--one-grc-catalog-with-type-views).
 
-Frameworks have Requirements, not just Controls. A Requirement may map to several Controls, and a Control may address parts of multiple Requirements. An implementation records where and for whom the Control operates and its settings; record an event trigger, cadence, or continuous applicability where relevant. The user's selection never changes assessment status by itself.
+- Show four type views: **Frameworks**, **Requirements**, **Policies**, and **Controls**. Default to **Frameworks** when opening the catalog to start a plan.
+- Search across all four types by default, with type badges on results. A user can narrow search to one type or explicitly browse **All types**. Do not open the unfiltered everything list by default.
+- Opening a Framework shows its complete Requirement checklist together, with source identifiers and versions. Requirements link to recommended Policies and mapped Controls; browsing a mapping does not establish satisfaction.
+- Individual Policies, Requirements, or Controls may start a company adoption without a one-item framework plan. A selected Control becomes operational only as a scoped Control Implementation; selection alone does not change implementation or assessment status.
+- Procedures, proof examples, and related questions are detail links, not additional top-level types. Tenant Evidence and assessment history are never catalog results. Company Adoptions resolves to the selected company and to the caller's authorized scope.
+
+### Terms at a glance
+
+| Term | What the record means |
+| --- | --- |
+| **Framework** (`OBJ-FWK-0001`) | A versioned reference that groups one or more Requirements and can also supply applicability or assessment guidance. |
+| **Requirement** (`OBJ-REQ-0001`) | What a source asks to be achieved or demonstrated. Preserve its source, identifier, and version; the company cannot change it by editing a Policy. |
+| **Policy** (`OBJ-POL-0001`) | The company's adopted rule or statement of expected behavior, responsibilities, or configuration. A catalog template is not a company policy until adopted. The policy can match or exceed an external requirement; approval does not prove operation. |
+| **Control** (`OBJ-CTL-0001`) | A measurable safeguard or practice that can address one or more Requirements. It is a definition, not a deployed setting. |
+| **Control Implementation** (`OBJ-CIM-0001`) | How a company realizes a Control: covered systems or people, scope, owner, settings, and applicable trigger, cadence, or always-on operation. Record one implementation per actual deployment; retain revisions when that deployment changes. |
+| **Evidence** (`OBJ-EVD-0001`) | An attributable artifact or assertion that supports a claim for a stated scope and period. An upload, attestation, and independent verification are not interchangeable. Record type, source, submitted time, coverage time or period, and review status separately. |
+| **Scoped Requirement** | A company plan's application of a versioned Requirement, with applicability, scope, owner, and when applicable a cadence or due date. This is a relationship record, not a new catalog term or Object ID. |
+| **Assessment Result** | The attributable conclusion for the applicable scope, assessed period, and criteria, referencing specific Evidence and implementation versions. This is a result record under Assessment (`OBJ-ASM-0001`), not a new Object ID. |
+
+**Example:** An administrator finds an MFA sample Policy and a privileged-access Control. The company adopts the Policy and records its actual Microsoft 365 MFA implementation with the relevant scope. A later plan reevaluates the same implementation and dated Evidence against its own Requirements; it records its own Assessment Result without copying the implementation or importing a prior verdict. Where a recurring Requirement only asks for a dated record, appropriate Evidence may be enough without a separate WAYWO ticket or sign-off.
 
 ## Scorecard and drill-down requirements
 
