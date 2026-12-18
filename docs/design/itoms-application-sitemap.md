@@ -3,14 +3,15 @@
 **File:** `itoms-application-sitemap.md`  
 **Baseline:** [Staff pilot](https://itoms-pilot.orangedune-cbc33dc5.southcentralus.azurecontainerapps.io/) · [last verified deployed build](https://github.com/jeretrax/itoms/commit/7fe3745cfd4f2815e6b6efe6fdce362f29491911)
 
-The tree follows the sidebar order. Indented items are tabs, panels, or actions inside a page, not necessarily separate URLs. The pilot is for fictional records only.
+The tree follows the pilot sidebar order and places future items where you would expect to find them. Indented items are pages, tabs, panels, or actions, not necessarily separate URLs. **Unmarked** items are in the pilot; **(Draft, not live)** means implemented in [PR #2](https://github.com/jeretrax/itoms/pull/2); **(Proposed)** means wanted but not built. Status labels apply to the branch below them unless noted. Pilot records are fictional.
 
-## In the pilot
+## Navigation tree
 
 - **ITOMS**
   - **Header / workspace selectors**
     - **Company → Site → Scope**: switch between assigned contexts. Scope is site-wide or a department where available.
     - The selection applies to the current view; it does not grant access.
+  - **Main-page Overview panels (Draft, not live)**: explain what you are looking at and what you can get from each main page.
   - **Workspaces**
     - **Overview**
       - **Welcome to ITOMS**: choose a company/site, start a framework plan, and record a first assessment.
@@ -21,6 +22,8 @@ The tree follows the sidebar order. Indented items are tabs, panels, or actions 
       - **Resources**: search and filter the Resource Access Map; pick and reorder columns; view an access summary or export CSV.
         - **Resource details**: review intended access and sample observed access separately.
         - **Intended access**: record the person/group, access level, approver, reason, and expiry; review assignment revisions. Does not change real permissions.
+      - **Access Map label (Draft, not live)**: renames the existing Resources tab.
+      - **Manage Resources (Draft, not live)**: list, add, and edit resources, including path or URL, purpose, owner, custodian, asset ID, related groups, sensitivity, and lifecycle. Resource metadata history stays separate from defined-access history.
       - **People & Groups**: browse intended recipients and their assigned resources; not a directory of group membership.
       - **Access Level Catalog**: None, Read, Read/write, Member, and Admin.
     - **Company Adoptions**
@@ -43,6 +46,14 @@ The tree follows the sidebar order. Indented items are tabs, panels, or actions 
       - **Plan dashboard**: verified requirements, policy coverage, evidence on file, and due dates; link directly to the scoped plan.
       - **Requirement details**: define applicability, boundary, owner and evidence due date; link policies and evidence; save a dated assessment.
       - **Policies & acknowledgements**: adopt versions, select sample audiences, and record acknowledgements. A site may offer a specific policy version to a department without sharing its evidence or approval status.
+    - **Budget Management (Proposed)**
+      - **Budget overview**: see proposed, approved, committed, and actual IT spend side by side; flag remaining budget and variances.
+      - **Budgets**: create a budget by company and fiscal period, with optional site or department scope. Support annual budgets and one-time initiatives.
+        - **Line items**: capture category, owner, estimate, and target date; distinguish one-time from recurring costs.
+        - **Why this spend**: link a line to a resource, service, initiative, risk, or compliance requirement.
+        - **Approval and changes**: record decisions and rationale; preserve the approved baseline when forecasts or amounts change.
+      - **Budget reports**: summarize by company, site, or department and show what needs approval or is over budget.
+      - **Product boundary**: ITOMS is for IT budget planning and oversight. Accounting remains the source for posted expenses; WAYWO keeps work tickets and labor budgets. Start with manual entries; integrations are not part of this proposal.
     - **Reports**
       - **My Plans**: compare your accessible plans across companies, sites, and departments. Review verified percentages, assessment statuses, policy coverage, evidence coverage and next proof due; open each plan dashboard.
     - **SOMS observations**
@@ -51,22 +62,15 @@ The tree follows the sidebar order. Indented items are tabs, panels, or actions 
       - **Working page shortcuts** and **mapped-only concept cards**. Service Lifecycle, Work & Handoffs, Knowledge & Policy, and QBR are not full working pages here. Administration and My Plans are available through their own sidebar entries.
   - **Administration & Support**
     - **Administration**: workspace setup summary and shortcuts; no directory or access-grant editing.
+    - **Audit Log (Draft, not live)**
+      - **Change history**: search by actor, dates, record, or changed field. Defined access changes show before and after.
+      - **Access as of a date**: see recorded ITOMS-defined access, not actual system permissions or historical group membership. Missing history is not “no access.”
+      - **Audit visibility**: staff see their own records. A manually designated auditor can see other staff’s history only inside an already authorized scope. No live grants have been made.
     - **Users & Access**: read-only sign-in/access information and sample policy audiences.
     - **Glossary**: search governance and application terms.
     - **Help Center**: workflow guidance and how to report a pilot issue.
     - **My Profile**: signed-in name, account, sign-in provider, access label, and selected workspace.
     - **Preferences**: start page, compact layout, time zone, date format, and clock display. Saved in the browser only.
     - **About ITOMS**: pilot purpose, limits, and where WAYWO and SOMS fit.
-
-## In draft PR #2, not in the pilot
-
-- **Main-page Overview panels**: what you are looking at and what you will get from the page.
-- **Resource Access Manager**
-  - **Access Map** replaces the **Resources** tab label.
-  - **Manage Resources**: list, add, and edit a resource's path/URL, purpose, owner, custodian, asset ID, related groups, sensitivity, and lifecycle. Resource metadata history is separate from defined access.
-- **Administration & Support → Audit Log**
-  - **Change history**: search by actor, dates, record, or changed field. Defined access changes show before and after.
-  - **Access as of a date**: look up a resource's recorded ITOMS-defined access on a date; missing history is not “no access.” Does not show actual system ACLs or historical group membership.
-  - **Audit visibility**: staff see their own records in the draft. A manually designated auditor can read other staff's log records only within scopes they already have access to. No live grants were made.
 
 [Draft PR #2](https://github.com/jeretrax/itoms/pull/2) · [Live navigation source](https://github.com/jeretrax/itoms/blob/7fe3745cfd4f2815e6b6efe6fdce362f29491911/web/index.html)
