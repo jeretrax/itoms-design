@@ -179,6 +179,30 @@ Scorecards show Current, Planned, and Target percentages with the underlying cou
 
 The final weighting formula, cross-framework aggregation policy, and treatment of alternative or compensating Controls remain open design decisions. V1 must not present a percentage as an external certification or compliance determination unless the applicable methodology and authority support that claim.
 
+## Company Adoptions and Catalog
+
+### Company Adoptions tree
+
+Start the GRC workspace with the selected company and show its actual and planned adoptions, not the full reference catalog. Keep the first level simple:
+
+~~~text
+Company Adoptions
+  Framework plans
+    CMMC Level 1 readiness
+      Scoped requirements
+  Individual adoptions
+    Company policies
+    Standalone requirements and control implementations
+~~~
+
+A framework plan expands to the source Framework version and its Requirement checklist. Show what is applicable, still needs scoping, or is not applicable; never hide a source requirement just because a suggested policy was not adopted. A scoped row opens the linked Policies, Procedures, Control Implementations, Evidence, and Assessment Results. Individual adoptions are not one-item plans; they reference the same company records if later linked to a framework. Retain company and site context across navigation. Records with multiple links remain single records.
+
+### Catalog entry points
+
+Offer three primary entry points: **Frameworks** (a source baseline with Requirements), **Requirements** (individual obligations or outcomes a company can take on), and **Policies** (templates or rules a company can choose to adopt). Also expose **Controls** as a browseable safeguard library. A Control can be selected as a starting point, but activating it means recording a scoped Control Implementation, not adopting an unscoped checkbox. Procedures, evidence examples, and related questions appear under relevant items instead of competing as adoption types.
+
+Frameworks have Requirements, not just Controls. A Requirement may map to several Controls, and a Control may address parts of multiple Requirements. An implementation records where and for whom the Control operates and its settings; record an event trigger, cadence, or continuous applicability where relevant. The user's selection never changes assessment status by itself.
+
 ## Scorecard and drill-down requirements
 
 The GRC Scorecard presents two coordinated views of the same canonical graph:
