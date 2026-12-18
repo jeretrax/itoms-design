@@ -36,6 +36,7 @@ The tree follows the pilot sidebar order and places future items where you would
       - **Audit question register**: choose a sample audit and review its questions, evidence requests, and assessment status.
       - **Evidence bundles**: record sample metadata or an approved reference; link one bundle to multiple questions. The pilot does not store attachment contents.
       - **Record an assessment**: save an outcome and rationale separately from evidence.
+      - **Findings & Remediation (Proposed)**: document assessed gaps and decide whether to accept, defer, or reject each proposed fix. Link accepted work to an initiative, WAYWO project/task, or other delivery record as appropriate. Completion does not change verified posture without supported reassessment.
     - **Risk Register**
       - **Risk index → Risk details**: create or revise risks, record ownership and ratings, and see decision history.
       - **Treatment and review**: record decisions, approval rationale, status, and follow-up.
@@ -46,6 +47,15 @@ The tree follows the pilot sidebar order and places future items where you would
       - **Plan dashboard**: verified requirements, policy coverage, evidence on file, and due dates; link directly to the scoped plan.
       - **Requirement details**: define applicability, boundary, owner and evidence due date; link policies and evidence; save a dated assessment.
       - **Policies & acknowledgements**: adopt versions, select sample audiences, and record acknowledgements. A site may offer a specific policy version to a department without sharing its evidence or approval status.
+    - **Initiatives & Projects (Proposed)**
+      - **Initiative portfolio**: see strategic and operational improvements by company, sponsor, stage, priority, and target outcome.
+        - **Initiative brief**: capture why it matters, the sponsor and accountable owner, scope, success criteria, budget link, and decisions. An initiative can sponsor zero or more projects; a project can also start independently.
+      - **Project proposals & approvals**: draft a bounded project with business objective, deliverables, scope, dependencies, estimated effort and cost, proposed delivery lead, and teams or capacity needed. Submit, approve, defer, or reject; retain the decision, approver, and rationale.
+        - **Initial resource assignment**: designate the accountable delivery lead or team and approve the intended staffing or capacity commitment in ITOMS. This is not a technician dispatch or a timesheet assignment.
+        - **WAYWO handoff**: once approved, link or hand off the approved scope, owner, resource commitment, and budget baseline to one WAYWO execution project. WAYWO owns detailed staffing and scheduling, task assignments, time, and day-to-day execution. A manual link works before integration exists.
+        - **Project oversight**: show status, milestones, material changes awaiting approval, and links to the execution record. Major changes to the approved scope, budget, or resource commitment return to ITOMS for a decision; routine replanning stays in WAYWO.
+    - **Service Commitments (Proposed)**
+      - **Company and site service scope**: see what was promised, who is accountable, which capabilities are included, and where exceptions apply. Link relevant commitments to evidence, reviews, or proposed work without turning ITOMS into a service desk.
     - **Budget Management (Proposed)**
       - **Budget overview**: see proposed, approved, committed, and actual IT spend side by side; flag remaining budget and variances.
       - **Budgets**: create a budget by company and fiscal period, with optional site or department scope. Support annual budgets and one-time initiatives.
@@ -56,6 +66,7 @@ The tree follows the pilot sidebar order and places future items where you would
       - **Product boundary**: ITOMS is for IT budget planning and oversight. Accounting remains the source for posted expenses; WAYWO keeps work tickets and labor budgets. Start with manual entries; integrations are not part of this proposal.
     - **Reports**
       - **My Plans**: compare your accessible plans across companies, sites, and departments. Review verified percentages, assessment statuses, policy coverage, evidence coverage and next proof due; open each plan dashboard.
+      - **Posture Scorecard (Proposed)**: compare Current (assessed), Planned (projected from accepted remediation), and Target (approved desired state); drill down to the requirement, evidence, finding, or remediation behind each result.
     - **SOMS observations**
       - **Sample observations**: view observed resource access and source, including no observation. No live monitoring runs here.
     - **Full workspace map**
@@ -74,3 +85,5 @@ The tree follows the pilot sidebar order and places future items where you would
     - **About ITOMS**: pilot purpose, limits, and where WAYWO and SOMS fit.
 
 [Draft PR #2](https://github.com/jeretrax/itoms/pull/2) · [Live navigation source](https://github.com/jeretrax/itoms/blob/7fe3745cfd4f2815e6b6efe6fdce362f29491911/web/index.html)
+
+The proposed oversight entries are based on [Work Architecture](work-architecture.md), [Workflow Model](07-ITOMS_WORKFLOW_MODEL.md), [GRC Architecture](grc-architecture.md), and [ADR-0011: Product responsibility boundaries](../../adr/ADR-0011-product-responsibility-boundaries.md). Initiative and Project are existing design concepts; their canonical record boundaries and automated handoff are not yet finalized.
