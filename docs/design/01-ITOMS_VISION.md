@@ -7,6 +7,8 @@ ITOMS is the management and governance product for IT operations. It retains the
 
 ## Governing vision for the whole ecosystem
 
+For the executive overview and the practical Help Center map, see [Ecosystem Vision and Help](start-here-vision-and-help.md). Use [Shared Definitions Start Here](start-here-shareddefinitions.md) for the glossary and End-User Dictionary.
+
 > **Make IT work meaningful and achievable. Help people separate what matters from the noise, know what they own and what they don't, and do good work without routinely staying late. Help businesses become more productive and profitable while protecting customers and their environments in ways they can demonstrate.**
 
 This is the overriding purpose of ITOMS, WAYWO, SOMS, MOMS, and future related products. It guides what we build, what we decline to build, and how we judge whether something worked. The ITOMS product scope below stays intact; the shared vision does not make ITOMS a prerequisite or move work between products.

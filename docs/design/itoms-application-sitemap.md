@@ -82,6 +82,7 @@ The tree follows the pilot sidebar order and places future items where you would
     - **Company IT Terms Glossary (Draft, not live)**: search the selected company's ratified IT definitions. Assigned stewards can draft and ratify versions. Separate from the ITOMS product glossary. The glossary draws most of its inspiration from industry standards such as ITIL.
     - **Glossary**: search governance and application terms.
     - **Help Center**: workflow guidance and how to report a pilot issue.
+      - **Resources (Draft, not live)**: [Ecosystem Vision and Help](start-here-vision-and-help.md) indexes the executive summary for Overview and the expanded staff and manager guide for the shared help map. Both use the [shared definitions](start-here-shareddefinitions.md).
     - **My Profile**: signed-in name, account, sign-in provider, access label, and selected workspace.
     - **Preferences**: start page, compact layout, time zone, date format, and clock display. Saved in the browser only.
     - **About ITOMS**: pilot purpose, limits, and where WAYWO and SOMS fit.
