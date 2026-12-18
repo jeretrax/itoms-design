@@ -19,3 +19,9 @@
 ## What each app links to
 
 Each product repo should expose `docs/design/START_HERE.md` from its root README. Its local page explains what the app owns, how to get started, and where it hands off. It links back here instead of copying these rules. App-facing Help and Start Here views may present relevant dictionary entries directly when built. Standalone apps may ship a pinned, compatible reference vocabulary; a documentation link must not turn into a runtime dependency or a grant of access.
+
+### Apps without a separate design repo
+
+The app's local `docs/design/START_HERE.md` can be just a pointer. Use an absolute URL to this shared page, list which shared definitions or contracts the app uses, and name who owns the source. Use a normal link to the maintained page for reading. If a build imports a shared schema, package, or contract, pin the provider's tag, release, or commit in the dependency configuration instead of pulling a moving branch.
+
+For an outside provider, link to the provider's authoritative documentation and record its applicable version and any access or license requirements. Don't copy the provider's material into each app or treat it as authority for ITOMS company-specific decisions.
