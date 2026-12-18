@@ -147,6 +147,19 @@ A lower item cannot override a restriction established by a higher item. Explici
 - Reports and audit records identify the context and effective time used when their interpretation depends on it.
 - New features must declare the canonical objects they use, the capabilities they expose, the context inputs they honor, and their archival behavior.
 
+## Cross-product company identity
+
+Use one stable Company ID for the same company across ITOMS, WAYWO, SOMS, and MOMS. A small shared Company Directory is the authority for those IDs and explicit relationships; ITOMS may be the initial management interface, but no product is a prerequisite for another. Maintain a stable product-suite User ID with a separately mapped Entra identity for pilot sign-in; do not key companies or people by names, email domains, or PSA identifiers. Authentication proves who signed in, not which records they may see.
+
+The primary company owns the installation. A related business with distinct operations (for example, a New York sister company) gets a separate company record under the same installation, with its own sites and operations. Division, department and site are scopes inside a company unless an intentionally independent company boundary is needed. Ownership, portfolio links and shared policies do not grant access. Each product enables companies independently, checks the authenticated user's company and product assignment on every scoped operation, and stores only its own records. Selectors list authorized companies enabled for that product; accept a remembered Company ID from another product only after rechecking it locally. The suite does not require one database per company or a shared database across apps. Start with one database per product and company-scoped records; a dedicated database is an optional isolation profile.
+
+### Multi-company pilot priority
+
+1. Keep the existing ITOMS header selector; replace the demo-only assumption with a server-returned, authorized company/site list. Preserve pilot record keys until an explicit migration maps them to stable IDs.
+2. Exercise one person assigned to both sister companies and one assigned only to one. Try direct links, API reads/writes, exports and cached lists under the wrong company and verify denial and no leakage. Treat single-company selection as the same model.
+3. Pilot enabling the sister company in WAYWO with the same ID and a selector that applies its own permissions. SOMS and MOMS use the same contract as they participate. Initiate cross-product links using the ID but never treat a link as an access grant.
+4. Leave parent policy/resource sharing as explicit future assignment, not an implicit consequence of affiliation. Keep implementation and evidence scoped separately.
+
 ## Validation questions
 
 Before approving a context-dependent feature, verify:
