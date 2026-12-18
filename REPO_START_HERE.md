@@ -4,6 +4,8 @@
 
 For product navigation, open [ITOMS Design Start Here](docs/design/START_HERE.md). For cross-product language and governance, open [Shared Services Start Here](docs/design/shared-services-start-here.md).
 
+**Purpose before features:** Apply the [governing ecosystem vision and feature approval screen](docs/design/01-ITOMS_VISION.md#governing-vision-for-the-whole-ecosystem) before accepting scope or designing work for any product in the suite.
+
 ## Ecosystem rule: one shared language, independent products
 
 > **Before you build:** For any shared concept, use the approved meaning in the [ITOMS Master Glossary](itoms_glossary.html) and its canonical registry. ITOMS is the source for company definitions and strategy when products are connected. This is a design authority, not a requirement to buy ITOMS or call it at runtime.

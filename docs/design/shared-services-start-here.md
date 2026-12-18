@@ -2,6 +2,8 @@
 
 **Use this page first when building, governing, or using more than one product.** ITOMS, WAYWO, SOMS, and MOMS share terminology and governance references. They do not need a live ITOMS connection to do their standalone jobs.
 
+> **Start with the [governing ecosystem vision](01-ITOMS_VISION.md#governing-vision-for-the-whole-ecosystem):** make work meaningful and achievable, keep commitments and ownership clear, protect people's time, improve business results, and show what security measures actually work. The [Master Glossary](../../itoms_glossary.html) is the first canonical node in the shared design map.
+
 ## Pick your starting point
 
 - **Users:** Open the [End-User Dictionary](end-user-dictionary.md) for plain-language meanings and examples.

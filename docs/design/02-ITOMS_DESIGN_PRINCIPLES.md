@@ -2,6 +2,8 @@
 
 **Status:** Proposed
 
+Apply these principles in service of the [governing ecosystem vision](01-ITOMS_VISION.md#governing-vision-for-the-whole-ecosystem). Use its feature approval screen to test priorities, ownership boundaries, time and business impact, and demonstrable security. This link does not ratify the proposed technical principles below.
+
 1. **The customer operations graph is the center.** Capabilities and experiences use shared canonical entities instead of maintaining disconnected copies.
 2. **Identity is permanent.** Canonical IDs identify concepts; display names and aliases may evolve.
 3. **One Primary Domain, many Facets.** Each first-class object has one owning Domain and may appear through many role-specific lenses.
