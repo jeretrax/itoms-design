@@ -1,0 +1,20 @@
+# End-User Dictionary
+
+**What this is:** A quick explanation of the words you see doing work across ITOMS, WAYWO, SOMS, and MOMS. The [Master Glossary](../../itoms_glossary.html) retains the shared definitions. This page makes them easier to use; it does not establish new ones. A company can ratify its own wording in the Company IT Terms Glossary without changing what another company sees.
+
+| Term | What it means in your work |
+| --- | --- |
+| **Scope** | What the screen, assessment, or decision covers, such as a company, site, department, or specific systems. Changing scope does not give you new permissions. |
+| **Company goal** | The outcome the company wants to reach. |
+| **Initiative** | The organized effort to reach a goal. It can contain several charters. |
+| **Charter** | The mandate for part of an initiative. Once approved and active, it tells you what is in scope, who has authority, and what resources were committed. |
+| **Project** | A defined piece of work with a specific result. ITOMS tracks the approved commitment; WAYWO tracks how the work gets done. |
+| **Ticket or task** | An item someone can work on and complete. Routine support can have a ticket without an initiative or project. |
+| **Time entry / note** | A record of time spent or an account of what was done. |
+| **Requirement** | What you need to satisfy or assess, such as an obligation in a framework. |
+| **Policy** | The rule your company adopts. It may match a requirement or go further. |
+| **Control** | A safeguard or practice that helps make a rule real. A defined control is not proof it has been put into use. |
+| **Evidence** | A record supporting a specific claim. A backup job report can show that the job ran; it does not prove a restore worked. |
+| **Intended vs. observed access** | Intended access is who should have access. Observed access is what a source recorded. One does not prove the other. |
+
+[Shared Services Start Here](shared-services-start-here.md) · [Governed meanings and context terms](../../itoms_glossary.html#context-work-terms) · [GRC terms](../../itoms_glossary.html#grc)

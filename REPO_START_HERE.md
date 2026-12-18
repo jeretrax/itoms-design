@@ -2,6 +2,8 @@
 
 > **Product scope gate:** [ADR-0011](adr/ADR-0011-product-responsibility-boundaries.md) governs what belongs in ITOMS. Archived and cross-product execution designs are reference only. Do not plan, engineer, or backfill WAYWO/SOMS execution capabilities as ITOMS features.
 
+For product navigation, open [ITOMS Design Start Here](docs/design/START_HERE.md). For cross-product language and governance, open [Shared Services Start Here](docs/design/shared-services-start-here.md).
+
 ## Ecosystem rule: one shared language, independent products
 
 > **Before you build:** For any shared concept, use the approved meaning in the [ITOMS Master Glossary](itoms_glossary.html) and its canonical registry. ITOMS is the source for company definitions and strategy when products are connected. This is a design authority, not a requirement to buy ITOMS or call it at runtime.
