@@ -78,7 +78,7 @@ The tree follows the pilot sidebar order and places future items where you would
       - **Access as of a date**: see recorded ITOMS-defined access, not actual system permissions or historical group membership. Missing history is not “no access.”
       - **Audit visibility**: staff see their own records. A manually designated auditor can see other staff’s history only inside an already authorized scope. No live grants have been made.
     - **Users & Access**: read-only sign-in/access information and sample policy audiences.
-    - **Company IT Terms Glossary (Draft, not live)**: search the selected company's ratified IT definitions. Assigned stewards draft, cite and compare official ITIL sources by edition, and ratify a saved version. The current ratified meaning stays in use while revisions are drafted. Separate from the ITOMS product glossary. Unreviewed source material isn't counted as checked.
+    - **Company IT Terms Glossary (Draft, not live)**: search the selected company's ratified IT definitions. Assigned stewards can draft and ratify versions. Separate from the ITOMS product glossary. The glossary draws most of its inspiration from industry standards such as ITIL.
     - **Glossary**: search governance and application terms.
     - **Help Center**: workflow guidance and how to report a pilot issue.
     - **My Profile**: signed-in name, account, sign-in provider, access label, and selected workspace.
