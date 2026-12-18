@@ -230,3 +230,7 @@ Before approving a work-oriented feature, verify:
 6. Are handoffs, decisions, exceptions, completion, and outcomes attributable?
 7. Does the Workspace present the work without becoming its canonical data model?
 8. Are existing Cases, Projects, Scenarios, Engagements, Assessments, Tasks, Topics, and Initiatives orchestrated rather than unnecessarily redefined?
+
+## Goal-to-Work Traceability Chain
+
+[Goal-to-Work Traceability Chain](goal-to-work-traceability-chain.md) is the suite build rule for the links from Company Goal → Initiative → Charter → Project → Ticket or Task → Time Entries and Notes. This is governance and execution traceability, distinct from the Work Function → Workflow → Task → Action model. The companion design defines product ownership, the approval handoff, and the first end-to-end acceptance test.
