@@ -171,3 +171,14 @@ Before approving a context-dependent feature, verify:
 5. What is the Effective Context and resolution order for the action?
 6. What remains visible or recoverable after the profile, mode, Lens, or responsible party changes?
 7. Can the system explain the authorization and context used for a material historical action?
+
+## Applying context to workspace screens
+
+The [application sitemap](itoms-application-sitemap.md#module-definitions-and-role-based-screens) is the stable map of product capabilities, pages, and proposed features. The [Master Glossary](../../itoms_glossary.html#context-work-terms) supplies shared meanings. A module is a named capability area in the interface, not a canonical Domain or a security boundary.
+
+- **Work Function selects the job.** Identify the outcome, such as deciding a project proposal or reviewing a resource's intended access. The same function and definitions apply across operating models and roles. A module may serve several functions; a function may span workspaces and products.
+- **Work role and Lens shape the screen.** Use the person's responsibility in the current context to choose landing views, relevant records, fields, and next actions. An executive lens emphasizes decisions and status; a compliance lens emphasizes requirements, evidence and review; an individual contributor lens emphasizes assigned work. Do not make separate canonical records, meanings, or histories for each role.
+- **Scope and Permissions enforce access.** Resolve company, site, department or other applicable scope and grants on the server before showing or changing records. A lens, job title, company switch, direct link, export, or handoff does not grant permission. Changing the view never overwrites history.
+- **Keep authority and execution separate.** A project sponsor can see a proposed outcome, approved budget baseline and nominated delivery team in ITOMS. The delivery lead opens the linked WAYWO project for staffing, tasks and time. A material change returns to ITOMS for approval. Each product checks access independently and retains its own authoritative records.
+
+**Screen design check:** name the function and role, identify the canonical record and scope, state what is highlighted versus permission-gated, and name the owner of each action. Use the same test for menus, deep links, search results and exports. This is a design rule, not a new pilot permission model.
