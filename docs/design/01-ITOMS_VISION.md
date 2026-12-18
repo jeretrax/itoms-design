@@ -21,6 +21,20 @@ This is the overriding purpose of ITOMS, WAYWO, SOMS, MOMS, and future related p
 
 Name the problem it solves, the people it helps, the product and person who own it, and what it will not own. Explain how the outcome can be demonstrated after deployment. Useful checks include fewer unresolved handoffs, less rework or after-hours work, healthier delivery economics, and stronger evidence that controls work for the claimed scope. Measure the result that fits the feature; don't add collection for its own sake. If a feature adds work, blurs ownership, or cannot show a meaningful benefit, narrow it, hand it to the right product, or don't build it.
 
+## The questions the suite keeps asking
+
+**Is it worth it?** That's the question behind the board discussion, budget request, policy decision, and IT planning meeting. The suite should make those decisions explicit, not quietly turn a business aspiration into an unfunded IT obligation.
+
+| Question | What the system should make clear |
+| --- | --- |
+| **1. Is it worth doing?** | The business outcome or obligation, the expected value or risk reduction, the alternatives, and what happens if we wait or do nothing. If the obligation is binding, the decision is how to meet it, not whether it can be ignored. |
+| **2. What exactly are we committing to?** | Which companies, locations, systems, people, and services are in scope; what's out of scope; what level of service or result is expected; and what would count as done. A goal isn't an open-ended promise. |
+| **3. Who can decide, and who has accepted responsibility?** | The sponsor or decision-maker, the accountable delivery owner, what authority they've actually been given, and who handles exceptions. Record that the owner accepted the commitment. Assigning work doesn't confer authority or capacity. |
+| **4. What are we backing it with, and what gives way?** | Approved budget or documented existing funding, staff time, tools, dependencies, and the work we'll defer, reduce, or stop if capacity is limited. Record whether the decision is to fund, narrow, defer, decline, or commit. An unbacked request stays a proposal. |
+| **5. Are we getting what we agreed to, and is it still worth it?** | Actual cost and effort, delivery against the agreement, usable evidence of the outcome, exceptions or missing proof, and the next decision or review. Reopen the decision when scope, cost, staffing, risk, or results change materially. |
+
+**Working rule:** Record the business decision alongside the [Goal-to-Work Traceability Chain](goal-to-work-traceability-chain.md). ITOMS owns the mandate, limits, funding and decision rights. The delivery product reports the work and actual effort; Finance remains the source for posted expenses. Bring the same decision record back to the next relevant meeting rather than inventing a separate report or approval chain for each audience. If scope, authority, acceptance, or resources are missing, surface what decision is needed instead of silently assigning the gap to IT.
+
 ## Core product scope
 
 - Executive and manager dashboards: service commitments, ownership, current/planned/target posture, and actions requiring a decision.
