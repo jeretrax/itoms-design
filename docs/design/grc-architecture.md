@@ -66,6 +66,14 @@ A **Requirement** (`OBJ-REQ-0001`) is a versioned statement within a Framework t
 
 Requirement identity preserves the source framework, source identifier, version, text, applicability, and effective period. A Requirement is not the same as a Control: it states what must be achieved, while a Control describes a reusable safeguard or practice used to meet one or more Requirements.
 
+### Scoped Requirement
+
+A **Scoped Requirement** is a company compliance plan's application of an existing, versioned Requirement to a defined company scope. It is a tracked relationship, not a copy of the catalog Requirement or a new first-class object. Record the plan, Requirement identifier and version, applicability and rationale, accountable owner, effective dates, and the applicable systems, sites, people, or data. Where relevant, capture assessment objectives, trigger, cadence, due date, and acceptable Evidence. Changes to company scope do not change the source Requirement.
+
+The company may link an existing Policy, Procedure, or Control Implementation, or document a gap. Linking says how the company intends to address the Requirement; it does not assert satisfaction. One implementation can exist before any compliance plan. When a plan is added, **reevaluate** that existing implementation against the plan's scope, period and criteria; do not duplicate its record or Evidence.
+
+If ongoing proof is required, track each reporting period or event as a dated occurrence against the Scoped Requirement. That occurrence may link to an optional WAYWO ticket; neither a ticket nor a formal sign-off is required to log a suitable dated report when the requirement only asks for documentation. A single occurrence may be referenced by multiple scoped requirements when the work and scope match.
+
 ### Control
 
 A **Control** (`OBJ-CTL-0001`) is a reusable, measurable safeguard or practice. Controls relate many-to-many with Requirements so the same implementation and Evidence can support several frameworks without duplication.
@@ -117,6 +125,8 @@ An **Assessment** (`OBJ-ASM-0001`) is an attributable, scoped evaluation against
 V1 Assessments are manual. A qualified actor reviews the applicable Requirement, Control, Control Implementation, and Evidence and records an assessment result with rationale. Imported or automated observations may be presented later as inputs, but they remain distinguishable from the assessor's conclusion.
 
 An **Assessment Result** is the versioned relationship/result record that connects an Assessment to its evaluated subject and records state, rationale, assessor, time, Evidence, exceptions, and review status. It is not promoted as a separate first-class object in this decision.
+
+For a compliance plan, the **Assessment Result** references the Scoped Requirement, evaluated period or occurrence where applicable, applicable criteria or assessment objectives, and the specific implementation and Evidence versions considered. Capture assessor identity and basis (self-attestation, internal review, or independent assessment as applicable). Keep implementation status, Evidence receipt or review, and the assessment conclusion separate. If the requirement is only to document quarterly backup activity, a suitable dated report covering the required systems and quarter can support the result without another ticket or sign-off. It does not establish a successful restore. A new framework or assessment period receives its own result; previous conclusions, Evidence, and implementation history remain intact.
 
 ### Finding
 
