@@ -2,6 +2,20 @@
 
 > **Product scope gate:** [ADR-0011](adr/ADR-0011-product-responsibility-boundaries.md) governs what belongs in ITOMS. Archived and cross-product execution designs are reference only. Do not plan, engineer, or backfill WAYWO/SOMS execution capabilities as ITOMS features.
 
+## Ecosystem rule: one shared language, independent products
+
+> **Before you build:** For any shared concept, use the approved meaning in the [ITOMS Master Glossary](itoms_glossary.html) and its canonical registry. ITOMS is the source for company definitions and strategy when products are connected. This is a design authority, not a requirement to buy ITOMS or call it at runtime.
+
+This rule applies to ITOMS, WAYWO, SOMS, MOMS, and any future product in the suite. Apply it to screens, documentation, schemas, APIs, integrations, reports, tests, and agent instructions.
+
+1. **Look up the concept before creating one.** Reuse its canonical ID where assigned, not its label or a database row ID. A product may use a clearer display label or product-specific alias, but must map it to the shared meaning. A genuinely different concept needs its own reviewed definition; a proposed term does not become canonical just because it appears in a design or pull request.
+2. **Keep the glossary layers distinct.** The Master Glossary defines shared product concepts. The Company IT Terms Glossary stores a company's ratified terminology and local usage, scoped to that company and versioned. Local usage must not silently change a shared schema or another company's meaning. Connected products reference the applicable ratified revision where it matters; standalone products can use a pinned, compatible vocabulary without ITOMS.
+3. **Don't turn wording into permissions.** The glossary explains terms. Approved policies, rules, scopes and grants control behavior. Publishing or renaming a term cannot grant access, approve spending, change a workflow, or rewrite historical records. Keep the definition and configured rule linked but distinct.
+4. **Preserve product ownership.** Use the [Goal-to-Work Traceability Chain](docs/design/goal-to-work-traceability-chain.md) for the handoff. ITOMS owns the connected company's governance definitions, strategy and approval decisions. WAYWO owns execution and time, SOMS owns technical observations, and MOMS owns marketing operations. Link records by stable IDs; do not duplicate them or require a live ITOMS call for standalone core work.
+5. **Make the glossary check part of review.** In the work package or pull request, list shared concepts touched, existing IDs or definition links, any local aliases, and the authoritative product. For a change in meaning, ownership, or compatibility, update the design and document the decision and migration before implementing the affected behavior.
+
+**Example:** A WAYWO “Delivery Project” may be the local label for the shared Project concept. WAYWO owns its tasks and time. If connected, it links to the applicable ITOMS charter and approval; it does not redefine Project, replace the charter, or require one to run every standalone project.
+
 ## Mandatory read order
 
 Any developer, AI coding assistant, agent, automation, or reviewer working in this repository MUST read these files before creating or changing ITOMS concepts, schema, UI, workflows, or documentation:
