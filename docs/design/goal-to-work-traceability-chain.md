@@ -29,6 +29,14 @@ Read top down to see what the company authorized. Read bottom up to explain why 
 
 If another product earns its own charter later, give it a distinct job and the same linking contract; don't change the chain to fit the number of products.
 
+## ITOMS is the foundation, not a prerequisite
+
+**ITOMS is the source for shared definitions, company strategy, goals, charters, and approved governance commitments when the suite is connected.** Connected products reference the applicable company, definition or approval version, rather than inventing a competing governance model. The shared platform directory and sign-in remain separate from an ITOMS subscription or runtime dependency.
+
+WAYWO, SOMS, and MOMS each work independently without an ITOMS account, subscription, or running instance. A standalone product can use shared product vocabulary, hold its own operational records, and run its core functions without making live calls to ITOMS. If the company connects ITOMS later, map existing company and record IDs to the shared references without duplicating records or rewriting history. Local operational fields and decisions remain owned by the product that executes the work. Missing or unavailable ITOMS references must be shown honestly; a missing link is not an approval, and an outage must not broaden permissions.
+
+**Standalone acceptance test:** Run the core workflow without ITOMS first. Then connect it, link the existing work to an approved ITOMS charter, and verify that definitions and strategy resolve from ITOMS while the work, time, notes, or observations remain in their original product.
+
 ## Build rules
 
 1. **Record authoritative links, not duplicate records.** Persist stable namespaced IDs, company/scope, and the approved charter or decision version at the handoff. ITOMS owns governance approval and the initial delivery commitment; WAYWO owns the execution project and downstream records.
